@@ -1,11 +1,11 @@
 {
-  "name": "web-team-project-template",
+  "name": "html-project-09",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build --base=\\html-project-09\\",
     "preview": "vite preview"
   },
   "devDependencies": {
