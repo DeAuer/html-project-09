@@ -18,6 +18,15 @@
 .materials-item {
   position: relative;
   height: 314px;
+}
+
+.materials-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   background: rgba(0, 0, 0, 0.4);
 }
 
@@ -47,7 +56,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-
+  z-index: 1;
   padding: 16px;
 
   color: #fff;
@@ -78,7 +87,7 @@
   }
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .container.materials {
     padding: 112px 64px 112px 64px;
   }
@@ -91,6 +100,6 @@
   .materials-item:nth-child(4),
   .materials-item:nth-child(5) {
     width: calc((100% - 48px) / 5);
-    height: 880px;
+    height: 873px;
   }
 }
