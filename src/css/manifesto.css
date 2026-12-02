@@ -1,0 +1,98 @@
+/* Manifesto - Mobile (від 375px)  */
+
+.manifesto {
+  padding: 64px 0;
+  color: #000;
+}
+
+.manifesto-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.manifesto-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.manifesto-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.manifesto-text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.manifesto-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 64px 48px;
+}
+
+.manifesto-item {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.manifesto-icon {
+  flex-shrink: 0;
+}
+
+.manifesto-item-title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.manifesto-item-text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Manifesto - Tablet (від 768px)  */
+
+@media only screen and (min-width: 768px) {
+  .manifesto-intro {
+    max-width: 380px;
+  }
+}
+
+/* Manifesto - Desktop (від 1440px)  */
+
+@media only screen and (min-width: 1440px) {
+  .manifesto {
+    padding: 0;
+  }
+
+  .manifesto-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .manifesto-intro {
+    flex-shrink: 0;
+    width: 380px;
+  }
+
+  .manifesto-title {
+    font-size: 48px;
+  }
+
+  .manifesto-text {
+    font-size: 18px;
+  }
+
+  .manifesto-list {
+    flex-grow: 1;
+  }
+
+  .manifesto-item-title {
+    font-size: 32px;
+  }
+}
