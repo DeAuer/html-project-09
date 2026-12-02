@@ -1,0 +1,103 @@
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+
+  background-color: #fff;
+  padding: 5px 20px;
+  row-gap: 15px;
+
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'logo close'
+    'nav  nav'
+    'cta  cta';
+
+  align-items: center;
+  grid-template-rows: auto auto auto;
+  align-content: start;
+
+  overflow-y: auto;
+}
+
+.mobile-menu.is-open {
+  display: grid;
+}
+
+.mobile-menu .logo {
+  grid-area: logo;
+  justify-self: start;
+}
+
+.mobile-menu .nav-link {
+  display: block;
+  padding: 12px 0;
+  text-align: center;
+}
+
+.mobile-nav {
+  grid-area: nav;
+  justify-self: stretch;
+  color: #000;
+}
+
+.menu-cta {
+  grid-area: cta;
+  justify-self: stretch;
+
+  padding: 11px 23px;
+  margin-top: 17px;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .mobile-menu {
+    padding-inline: 32px;
+
+    grid-template-columns: 1fr auto auto;
+    grid-template-rows: auto auto;
+
+    grid-template-areas:
+      'logo cta close'
+      'nav  nav nav';
+
+    column-gap: 16px;
+  }
+
+  .menu-cta {
+    margin-top: 0;
+    padding: 7px 19px;
+  }
+}
+
+.close-menu-btn .icon {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.close-menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  width: 40px;
+  height: 40px;
+
+  grid-area: close;
+  justify-self: end;
+}
+
+@media screen and (min-width: 1440px) {
+  .mobile-menu.is-open {
+    display: none;
+  }
+}
