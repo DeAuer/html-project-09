@@ -14,6 +14,10 @@
   -webkit-text-size-adjust: 100%;
 }
 
+button {
+  flex-shrink: 0;
+}
+
 body {
   display: flex;
   flex-direction: column;
@@ -26,28 +30,110 @@ main {
   flex-grow: 1;
 }
 
-h1, h2, h3, h4, h5, h6, p {
-    margin-top: 0;
-    margin-bottom: 0;
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 3px;
 }
-ul, ol {
-    margin-top: 0;
-    margin-bottom: 0;
-    padding-left: 0;
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
 }
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
+
+.logo-text {
+  font-weight: 500;
+  font-size: 31px;
+  line-height: 1.4;
+  color: #000;
 }
-a {
-    color: inherit;
-    text-decoration: none;
+
+/*------------ секція для кнопочок-тицялок ------------ */
+
+.button {
+  border: 1px solid #000;
+  cursor: pointer;
+  text-align: center;
+
+  transition:
+    background-color 350ms ease,
+    color 350ms ease;
 }
-ul {
-    list-style-type: none;
+
+.button-primary {
+  background-color: #000;
+  color: #fff;
 }
-button {
-    cursor: pointer;
-    flex-shrink: 0;
+
+.button-primary:active {
+  background-color: #aaa;
+  color: #000;
+}
+
+.button-primary:hover,
+.button-primary:focus {
+  background-color: #fff;
+  color: #000;
+}
+
+.button-secondary {
+  background-color: #fff;
+  color: #000;
+}
+
+.button-secondary:hover,
+.button-secondary:focus {
+  background-color: #000;
+  color: #fff;
+}
+
+.button-secondary:active {
+  background-color: #444;
+  color: #fff;
+}
+
+/*------------ вимкнені тицялки ------------ */
+
+.button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* це щоб не активна тицялка не змінювала колір при наведенні
+а специфічність лишається незмінною */
+
+.button-primary:disabled {
+  background-color: #000;
+  color: #fff;
+}
+
+.button-secondary:disabled {
+  background-color: #fff;
+  color: #000;
+}
+
+/*------------ Навігація ------------ */
+
+.nav-link {
+  color: #000;
+  outline: 1px solid transparent;
+  outline-offset: -1px;
+
+  transition:
+    background-color 250ms ease,
+    outline-color 250ms ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  outline-color: #000;
+}
+
+.nav-link:active {
+  background-color: #eee;
+}
+
+/*------------ Ховаємо прокрутку в js ------------ */
+.no-scroll {
+  overflow: hidden;
 }

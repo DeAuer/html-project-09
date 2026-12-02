@@ -1,16 +1,12 @@
-.section-title {
+
+.section-title-cont {
     font-weight: 700;
     font-size: 36px;
     line-height: 120%;
     margin-top: 40px;
     margin-bottom: 24px;
 }
-.text {
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 1.5;
-}
-.form {
+.form-cont {
     margin-top: 32px;
     margin-bottom: 24px;
 }
@@ -35,7 +31,7 @@
 .text-input:focus {
     outline: none;
     border: 1px solid #AAAAAA;
-    color: #AAAAAA;
+    
 }
 .form-input:not(:placeholder-shown):invalid {
     border-color:  #C40000;
@@ -110,10 +106,10 @@
     }
 }
 @media only screen and (min-width: 1440px) {
-    .section-title {
+    .section-title-cont {
         font-size: 48px;
     }
-    .text {
+    .text-cont {
         font-size: 18px;
     }
     .notebook {
@@ -126,5 +122,8 @@
     .contacts .container {
         display: flex;
         gap: 80px;
+    }
+    .content-cont {
+        flex: 1;
     }
 }
