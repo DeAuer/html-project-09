@@ -12,7 +12,7 @@
 }
 .form {
     margin-top: 32px;
-    margin-bottom:  40px;
+    margin-bottom: 24px;
 }
 .form-group {
     display: flex;
@@ -24,21 +24,90 @@
     width: 100%;
     border: 1px solid #000;
     padding: 12px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: transparent;
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+                border 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.form-input:focus,
+.text-input:focus {
+    outline: none;
+    border: 1px solid #AAAAAA;
+    color: #AAAAAA;
+}
+.form-input:not(:placeholder-shown):invalid {
+    border-color:  #C40000;
+    color: #C40000;
+}
+.text-invalid {
+    display: none;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #C40000;
+}
+.form-input:not(:placeholder-shown):invalid + .text-invalid {
+    display: block;
 }
 .text-input {
     height: 180px;
     width: 100%;
     border: 1px solid #000;
     padding: 12px;
-}
-textarea::placeholder {
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
+    color: #000;
+    background-color: transparent;
+}
+.form-input::placeholder,
+.text-input::placeholder {
     color: rgba(0, 0, 0, 0.6);
 }
+.button-start {
+    padding: 12px 24px;
+    border: 1px solid #000000;
+    background-color: #000000;
+    color: #FFFFFF;
+    width: 100%;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    white-space: nowrap;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+                color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+                border 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.button-start:hover,
+.button-start:focus {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+.button-start:active {
+    background-color: #AAAAAA;
+    color: #000000;
+}
+.button-start:disabled {
+    border: 1px solid #AAAAAA;
+    background-color: #AAAAAA;
+    color: #FFFFFF;
+}
+.notebook {
+    object-fit: cover;
+    object-position: center;
+    flex-shrink: 0;
+}
 @media only screen and (min-width: 768px) {
-
+    .button-start {
+        width: 208px;
+    }
+    .notebook {
+        width: 704px;
+        height: 566px;
+    }
 }
 @media only screen and (min-width: 1440px) {
     .section-title {
@@ -46,5 +115,16 @@ textarea::placeholder {
     }
     .text {
         font-size: 18px;
+    }
+    .notebook {
+        width: 616px;
+        height: 734px;
+    }
+    .button-start {
+        margin-bottom: 0;
+    }
+    .contacts .container {
+        display: flex;
+        gap: 80px;
     }
 }
