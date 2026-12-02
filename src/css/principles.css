@@ -5,11 +5,17 @@ width: 375px;
 height: 1336px;
 
 }
+.principles-content {  
+   
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
 
+}
 .principles-title {  
     margin-top: 40px;
     margin-bottom: 24px;
-    max-width: 600px;
+
 
 font-family: "Roboto", sans-serif;
 font-weight: 700;
@@ -17,12 +23,8 @@ font-size: 36px;
 line-height: 1.2;
 color: #000;
 }
-.principiles-content {    
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-
-font-family: "Roboto", sans-serif;
+.principles-description{
+ font-family: "Roboto", sans-serif;
 font-weight: 400;
 font-size: 16px;
 line-height: 1.5;
@@ -56,42 +58,87 @@ line-height: 1.5;
 color: #000;
 }
 .principles-image__img{
-border: 8px solid red;
-color: red;
+ width:335px;
+  height:357px;
 }
-
 @media (min-width: 768px) {
-    .our-principles {
-        padding: 64px 20px;
+.our-principles {
+padding:0px;
     }
+.about-container{
+padding: 64px 32px;
+  width: 100%;
+}
+.principles-title { 
+    font-family: "Roboto", sans-serif;
+font-weight: 700;
+font-size: 36px;
+line-height: 1.2;
+color: #000;
+white-space: nowrap;
+}
+.principles-content {  
+flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+.principles-list{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+.principles-image__img{
+    width: 751px;
+    height: 704px;
+}
+}
+    @media (min-width: 1200px) {
+  .about-container{
+padding: 112px 64px;
+  width: 100%;
+  }
+.about-container{
+    display: flex;
 
-    .principles-title {
-        font-size: 36px;
-    }
-
-    .principles-description {
-        font-size: 18px;
-    }
-
-    .principles-list {
-        grid-template-columns: 1fr;
-    }
-
-    .principles-image img {
-        height: 450px;
-    }
+}
+.principles-content { 
+    
+    padding: 54.53px 0px ;
+    /* flex-direction: column; */
+    /* align-items: flex-start; */
+    /* text-align: left; */
+    width: 616px;
+}
+.principles-content,
+.principles-image {
+  /* width: calc((100% - 24px) / 2); */
+ 
+}
+.principles-title{
+    display:inline-block;
+   width: 616px;
+  
+}
+.principles-description{
+    width: 616px;
 
 
 }
 
+.principles-list{
+    display: flex;
+    flex-direction: row;
 
-    @media (min-width: 1200px) {
-    /* .about-container {
-        grid-template-columns: 1fr;
-        gap: 50px;
-    } */
+}
 
-    .principles-title {
-        font-size: 48px;
-    }
+
+
+
+
+
+.principles-image__img{
+    width: 616px;
+    height: 657px;
+
+}
 }
