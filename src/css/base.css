@@ -1,7 +1,5 @@
 :root {
-  /* font-family: Inter, Avenir, Helvetica, Arial, sans-serif; */
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-size: 16px;
   line-height: 1.5;
   font-weight: 400;
@@ -16,17 +14,126 @@
   -webkit-text-size-adjust: 100%;
 }
 
+button {
+  flex-shrink: 0;
+}
+
 body {
   display: flex;
   flex-direction: column;
-  min-width: 100vw;
   min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
 }
 
 main {
   flex-grow: 1;
 }
-main:has(.back-link) {
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.logo-text {
+  font-weight: 500;
+  font-size: 31px;
+  line-height: 1.4;
+  color: #000;
+}
+
+/*------------ секція для кнопочок-тицялок ------------ */
+
+.button {
+  border: 1px solid #000;
+  cursor: pointer;
   text-align: center;
+
+  transition:
+    background-color 350ms ease,
+    color 350ms ease;
+}
+
+.button-primary {
+  background-color: #000;
+  color: #fff;
+}
+
+.button-primary:active {
+  background-color: #aaa;
+  color: #000;
+}
+
+.button-primary:hover,
+.button-primary:focus {
+  background-color: #fff;
+  color: #000;
+}
+
+.button-secondary {
+  background-color: #fff;
+  color: #000;
+}
+
+.button-secondary:hover,
+.button-secondary:focus {
+  background-color: #000;
+  color: #fff;
+}
+
+.button-secondary:active {
+  background-color: #444;
+  color: #fff;
+}
+
+/*------------ вимкнені тицялки ------------ */
+
+.button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* це щоб не активна тицялка не змінювала колір при наведенні
+а специфічність лишається незмінною */
+
+.button-primary:disabled {
+  background-color: #000;
+  color: #fff;
+}
+
+.button-secondary:disabled {
+  background-color: #fff;
+  color: #000;
+}
+
+/*------------ Навігація ------------ */
+
+.nav-link {
+  color: #000;
+  outline: 1px solid transparent;
+  outline-offset: -1px;
+
+  transition:
+    background-color 250ms ease,
+    outline-color 250ms ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  outline-color: #000;
+}
+
+.nav-link:active {
+  background-color: #eee;
+}
+
+/*------------ Ховаємо прокрутку в js ------------ */
+.no-scroll {
+  overflow: hidden;
 }
