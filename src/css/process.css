@@ -1,0 +1,84 @@
+/* Загальні стилі контейнера */
+.process-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Стилі заголовка секції */
+.process-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+
+  color: #000;
+}
+
+/* Стилі списку етапів процесу */
+.steps {
+  /* створення css counter для нумерації списку */
+  counter-reset: step;
+}
+
+/* Стилі li списку етапів процесу */
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  /* встановлення кроку лічильника (css counter) */
+  counter-increment: step;
+}
+
+.step:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+/* тут прикріпляється ::after через position: absolute */
+.step-number {
+  position: relative;
+}
+
+.step-number::before {
+  /* оголошення лічильника */
+  content: counter(step);
+
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+
+  color: #000;
+}
+
+.step:not(:last-child) .step-number:not(:last-child)::after {
+  content: '';
+  position: absolute;
+
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 2px;
+  height: 222px;
+  background: #000;
+}
+
+/* Стилі заголовка li */
+.step-title {
+  margin-bottom: 16px;
+
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.4;
+
+  color: #000;
+}
+
+/* Текст li */
+.step-description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+
+  color: #000;
+}
