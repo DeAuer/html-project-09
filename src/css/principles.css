@@ -1,0 +1,70 @@
+.about-container {
+    padding: 64px 20px;
+    width: 375px;
+    height: 1336px;
+
+}
+
+.principles-content {
+
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+
+}
+
+.principles-title {
+    margin-top: 40px;
+    margin-bottom: 24px;
+
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.2;
+    color: #000;
+}
+
+.principles-description {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000;
+
+}
+
+.principles-list {
+    margin-top: 32px;
+    margin-bottom: 40px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.principle-content__title {
+    padding-top: 8px;
+    padding-bottom: 16px;
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.principle-item:not(:last-child) {
+    margin-bottom: 32px;
+}
+
+.principles-content__description {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000;
+}
+
+.principles-image__img {
+    width: 335px;
+    height: 357px;
+}
