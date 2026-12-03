@@ -30,11 +30,6 @@
   background: rgba(0, 0, 0, 0.4);
 }
 
-.material-description {
-  line-height: 1.5;
-  color: #fff;
-}
-
 .material-name {
   font-weight: 700;
   font-size: 18px;
@@ -63,12 +58,12 @@
 }
 
 .container.materials {
-  padding: 64px 20px 64px 20px;
+  padding: 64px 20px;
 }
 
 @media (min-width: 768px) {
   .container.materials {
-    padding: 64px 32px 64px 32px;
+    padding: 64px 32px;
   }
 
   .materials-list {
@@ -87,7 +82,7 @@
   }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1440px) {
   .container.materials {
     padding: 112px 64px 112px 64px;
   }
