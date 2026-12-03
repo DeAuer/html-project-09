@@ -1,0 +1,49 @@
+<section id="contacts" class="contacts">
+    <div class="container">
+        <div class="content-cont">
+          <div class="description-cont">
+            <h2 class="section-title-cont">Bring Your Vision to Life</h2>
+            <p class="text-cont">You're in the right place. Share your thoughts with us, and we'll collaborate to make your concept a reality.</p>
+          </div>
+          <form class="form-cont">
+            <div class="form-group">
+                <label for="user-name" class="form-label">Name*</label>
+                <input type="text" 
+                       name="name" 
+                       id="user-name" 
+                       class="form-input" 
+                       minlength="5" 
+                       maxlength="64"
+                       required 
+                       placeholder="Your name">
+                <span class="text-invalid">Error Text</span>
+            </div>
+            <div class="form-group">
+                <label for="user-email" class="form-label">Email*</label>
+                <input type="email" 
+                       name="email" 
+                       id="user-email" 
+                       class="form-input"
+                       pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                       required
+                       placeholder="Your email">
+                <span class="text-invalid">Error Text</span>
+            </div>  
+            <div class="form-group">
+                <label for="user-comment" class="form-label">Describe Your Vision</label>
+                <textarea name="comment" 
+                          id="user-comment" 
+                          rows="5"
+                          maxlength="500" 
+                          placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style." 
+                          class="text-input"></textarea>          
+            </div>
+            <button class="button-start" type="submit">Start the Conversation</button>
+          </form>
+        </div>
+        <img src="../img/notebook.png"
+             srcset="../img/notebook.png 1x, ../img/notebook@2x.png 2x" 
+             alt="clothing sketches"
+             class="notebook">
+    </div>
+</section>
