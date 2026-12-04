@@ -1,4 +1,6 @@
- .about-container {
+
+  .about-container {
+
 padding: 64px 20px;
 
 }
@@ -171,7 +173,5 @@ object-fit: cover;
 .principle-item:not(:last-child){
 margin-bottom: 0px;
 }
-
-
 
 }
