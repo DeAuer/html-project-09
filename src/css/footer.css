@@ -1,6 +1,128 @@
-/* .footer {
-  padding: 20px 0;
+/* скидання базових відступів із base.css */
+.footer .container {
+  padding: 0;
 }
+
+.footer {
+  padding: 48px 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .footer {
+    padding: 48px 32px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .footer {
+    padding: 80px 64px;
+  }
+}
+
+/* стилі для блоку з логотипом, навігацією та соцмережами */
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  padding-bottom: 40px;
+}
+
+@media screen and (min-width: 768px) {
+  .footer-content {
+    padding-bottom: 80px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+  }
+}
+
+/* стилі для заголовка футера */
+.footer-title {
+  display: flex;
+  align-items: center;
+
+  font-weight: 500;
+  font-size: 37px;
+  line-height: 1.4;
+
+  color: #000;
+}
+
+@media screen and (min-width: 1440px) {
+  .footer-title {
+    font-size: 20px;
+  }
+
+  /* зміна розміру svg іконки */
+  .footer-title-icon {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+/* стилі меню навігації */
+.footer-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* щоб текст розташовувася в один рядок */
+.footer-menu-item {
+  flex-shrink: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .footer-menu {
+    flex-direction: row;
+  }
+}
+
+/* стилі для списку соцмереж */
+.footer-socials {
+  display: flex;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .footer-socials {
+    gap: 12px;
+  }
+}
+
+/* зміна розміру svg іконки */
+@media screen and (min-width: 1440px) {
+  .footer-socials-ill {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* стилі для блоку з копірайтом */
+.footer-credits {
+  padding-top: 32px;
+  text-align: center;
+
+  border-top: 1px solid #000;
+}
+
+/* стилі для тексту копірайту */
+.footer-copyright {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+
+  color: #000;
+}
+
+/*
 .footer-desc {
   text-align: center;
 }
