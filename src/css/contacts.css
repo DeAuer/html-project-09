@@ -1,3 +1,7 @@
+.contacts {
+  padding-block: 64px;
+}
+
 .section-title-cont {
   font-weight: 700;
   font-size: 36px;
@@ -5,16 +9,21 @@
   margin-top: 40px;
   margin-bottom: 24px;
 }
+
 .form-cont {
   margin-top: 32px;
   margin-bottom: 24px;
 }
+
 .form-group {
+  position: relative;
+
   display: flex;
   flex-direction: column;
   gap: 8px;
   margin-bottom: 24px;
 }
+
 .form-input {
   width: 100%;
   border: 1px solid #000;
@@ -27,25 +36,35 @@
     color 250ms cubic-bezier(0.4, 0, 0.2, 1),
     border 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
+
 .form-input:focus,
 .text-input:focus {
   outline: none;
   border: 1px solid #aaaaaa;
 }
+
 .form-input:not(:placeholder-shown):invalid {
   border-color: #c40000;
   color: #c40000;
 }
+
 .text-invalid {
   display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+
   font-weight: 400;
   font-size: 12px;
   line-height: 1.5;
   color: #c40000;
 }
+
 .form-input:not(:placeholder-shown):invalid + .text-invalid {
   display: block;
 }
+
 .text-input {
   height: 180px;
   width: 100%;
@@ -57,35 +76,42 @@
   color: #000;
   background-color: transparent;
 }
+
 .form-input::placeholder,
 .text-input::placeholder {
   color: rgba(0, 0, 0, 0.6);
 }
+
 .button-start {
   padding: 12px 24px;
   width: 100%;
   margin-bottom: 40px;
   white-space: nowrap;
 }
+
 .button-start:hover,
 .button-start:focus {
   background-color: #ffffff;
   color: #000000;
 }
+
 .button-start:active {
   background-color: #aaaaaa;
   color: #000000;
 }
+
 .button-start:disabled {
   border: 1px solid #aaaaaa;
   background-color: #aaaaaa;
   color: #ffffff;
 }
+
 .notebook {
   object-fit: cover;
   object-position: center;
   flex-shrink: 0;
 }
+
 @media only screen and (min-width: 768px) {
   .button-start {
     width: 208px;
@@ -95,7 +121,12 @@
     height: 566px;
   }
 }
+
 @media only screen and (min-width: 1440px) {
+  .contacts {
+    padding-block: 112px;
+  }
+
   .section-title-cont {
     font-size: 48px;
   }

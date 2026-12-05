@@ -1,6 +1,7 @@
 /* Manifesto - Mobile (від 375px)  */
 
 .manifesto {
+  padding-block: 64px;
   color: #000;
 }
 
@@ -66,7 +67,7 @@
 
 @media only screen and (min-width: 1440px) {
   .manifesto {
-    padding: 0;
+    padding-block: 112px;
   }
 
   .manifesto-container {

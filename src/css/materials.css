@@ -1,3 +1,7 @@
+.materials-section {
+  padding-block: 64px;
+}
+
 .materials-title {
   font-size: 36px;
   line-height: 1.2;
@@ -52,20 +56,12 @@
   left: 0;
   right: 0;
   z-index: 1;
-  padding: 16px;
+  padding: 12px;
 
   color: #fff;
 }
 
-.container.materials {
-  padding: 64px 20px;
-}
-
 @media (min-width: 768px) {
-  .container.materials {
-    padding: 64px 32px;
-  }
-
   .materials-list {
     flex-direction: row;
     flex-wrap: wrap;
@@ -83,10 +79,9 @@
 }
 
 @media (min-width: 1440px) {
-  .container.materials {
-    padding: 112px 64px 112px 64px;
+  .materials-section {
+    padding-block: 112px;
   }
-
   .materials-list {
     flex-wrap: nowrap;
   }
