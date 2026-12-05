@@ -125,6 +125,8 @@ main {
 /*------------ Навігація ------------ */
 
 .nav-link {
+  padding: 0 4px;
+
   color: #000;
   outline: 1px solid transparent;
   outline-offset: -1px;
