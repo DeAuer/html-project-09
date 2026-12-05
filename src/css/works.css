@@ -1,37 +1,14 @@
 .works {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  flex-direction: column;
-  padding: 64px 20px;
-}
-
-@media only screen and (min-width: 768px) {
-  .works {
-    padding: 64px 32px;
-  }
+  padding-block: 64px;
 }
 
 @media only screen and (min-width: 1440px) {
   .works {
-    padding: 112px 64px;
+    padding-block: 112px;
   }
-}
 
-.works-container {
-  width: 100%;
-  max-width: 335px;
-}
-
-@media only screen and (min-width: 768px) {
-  .works-container {
-    max-width: 704px;
-  }
-}
-
-@media only screen and (min-width: 1440px) {
-  .works-container {
-    max-width: 1280px;
+  .works-container.container {
+    padding-inline: 80px;
   }
 }
 

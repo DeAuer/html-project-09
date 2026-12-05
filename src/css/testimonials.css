@@ -1,3 +1,7 @@
+.testimonials {
+  padding-block: 64px;
+}
+
 .testimonials-container {
   display: flex;
   align-items: center;
@@ -71,6 +75,10 @@
 /* Desktop */
 
 @media only screen and (min-width: 1440px) {
+  .testimonials {
+    padding-block: 112px;
+  }
+
   .testimonials-title {
     font-size: 48px;
   }

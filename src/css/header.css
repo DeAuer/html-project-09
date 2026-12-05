@@ -1,14 +1,15 @@
 /*  Це Header - Mobile (від 375px) */
+
 .header {
   background-color: #fff;
+  padding-block: 5px;
 }
+
 .header-container {
   display: flex;
   align-items: center;
-  min-height: 72px;
-  padding-top: 0;
-  padding-bottom: 0;
 }
+
 .header-logo {
   margin-right: auto;
 }
@@ -25,7 +26,9 @@
   width: 40px;
   height: 40px;
   padding: 0;
+  margin-block: 11px;
 }
+
 .button-menu-icon {
   width: 24px;
   height: 24px;
@@ -44,18 +47,61 @@
 }
 /* Header - Desktop (від 1440px) */
 @media only screen and (min-width: 1440px) {
+  .header {
+    padding-block: 0;
+  }
+
   .header-container {
     gap: 32px;
+  }
+
+  .header-nav .nav-link {
+    display: block;
+    padding-block: 24px;
   }
 
   .header-nav {
     display: block;
   }
+
   .header-nav-list {
     display: flex;
     gap: 32px;
   }
+
   .button-menu {
     display: none;
+  }
+
+  .header-nav .nav-link {
+    position: relative;
+    outline: none;
+  }
+
+  .header-nav .nav-link:hover,
+  .header-nav .nav-link:focus {
+    outline: none;
+  }
+
+  .header-nav .nav-link::after {
+    content: '';
+    position: absolute;
+
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1.5em;
+
+    transform: translateY(-50%);
+
+    border: 1px solid transparent;
+    pointer-events: none;
+
+    transition: border-color 250ms ease;
+  }
+
+  .header-nav .nav-link:hover::after,
+  .header-nav .nav-link:focus::after {
+    border-color: #000;
   }
 }

@@ -1,5 +1,9 @@
 /* Hero - Mobile (from 375px) */
 
+.hero {
+  padding-block: 64px;
+}
+
 .hero-content {
   display: flex;
   flex-direction: column;
@@ -56,6 +60,10 @@
 /* Hero - Desktop (from 1440px) */
 
 @media only screen and (min-width: 1440px) {
+  .hero {
+    padding-block: 112px;
+  }
+
   .hero-title {
     font-size: 56px;
   }

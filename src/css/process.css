@@ -1,4 +1,15 @@
 /* Загальні стилі контейнера */
+
+#process {
+  padding-block: 64px;
+}
+
+@media only screen and (min-width: 1440px) {
+  #process {
+    padding-block: 112px;
+  }
+}
+
 .process-content {
   display: flex;
   flex-direction: column;
