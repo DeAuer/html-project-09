@@ -65,26 +65,36 @@ main {
   color: #fff;
 }
 
-.button-primary:active {
-  background-color: #aaa;
-  color: #000;
-}
-
-.button-primary:hover,
-.button-primary:focus {
-  background-color: #fff;
-  color: #000;
-}
-
 .button-secondary {
   background-color: #fff;
   color: #000;
 }
 
-.button-secondary:hover,
-.button-secondary:focus {
-  background-color: #000;
-  color: #fff;
+/* ------------ Hover - тільки для пристроїв, що підтримують наведення ------------ */
+
+@media (hover: hover) and (pointer: fine) {
+  .button-primary:hover {
+    background-color: #fff;
+    color: #000;
+  }
+
+  .button-secondary:hover {
+    background-color: #000;
+    color: #fff;
+  }
+}
+
+/* ------------ Фокус для клавіатурної навігації ------------ */
+
+.button:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+/* Active */
+.button-primary:active {
+  background-color: #aaa;
+  color: #000;
 }
 
 .button-secondary:active {
@@ -115,6 +125,8 @@ main {
 /*------------ Навігація ------------ */
 
 .nav-link {
+  padding: 0 4px;
+
   color: #000;
   outline: 1px solid transparent;
   outline-offset: -1px;

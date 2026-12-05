@@ -1,0 +1,117 @@
+/* Загальні стилі контейнера */
+.process-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@media screen and (min-width: 768px) {
+  .process-content {
+    flex-direction: row;
+  }
+}
+
+/* Стилі заголовка секції */
+.process-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+
+  color: #000;
+}
+
+@media screen and (min-width: 1440px) {
+  .process-title {
+    font-size: 48px;
+    min-width: 416px;
+  }
+}
+
+/* Стилі списку етапів процесу */
+.steps {
+  /* створення css counter для нумерації списку */
+  counter-reset: step;
+}
+
+/* Стилі li списку етапів процесу */
+.step {
+  display: flex;
+  gap: 16px;
+
+  /* встановлення кроку лічильника (css counter) */
+  counter-increment: step;
+}
+
+@media screen and (min-width: 768px) {
+  .step {
+    gap: 40px;
+  }
+}
+
+.step:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.step-number::before {
+  display: block;
+
+  /* оголошення лічильника */
+  content: counter(step);
+
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+
+  color: #000;
+}
+
+@media screen and (min-width: 1440px) {
+  .step-number::before {
+    font-size: 48px;
+  }
+}
+
+.step:not(:last-child) .step-number:not(:last-child)::after {
+  content: '';
+
+  display: block;
+  margin: 16px auto 0;
+
+  width: 2px;
+  height: 222px;
+  background: #000;
+}
+
+@media screen and (min-width: 768px) {
+  .step:not(:last-child) .step-number:not(:last-child)::after {
+    height: 120px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .step:not(:last-child) .step-number:not(:last-child)::after {
+    height: 100px;
+  }
+}
+
+/* Стилі заголовка li */
+.step-title {
+  margin-bottom: 16px;
+
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.4;
+
+  color: #000;
+}
+
+@media screen and (min-width: 1440px) {
+  .step-title {
+    font-size: 20px;
+  }
+}
+
+/* Текст li */
+.step-description {
+  color: #000;
+}

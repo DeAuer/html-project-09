@@ -1,0 +1,167 @@
+
+  .about-container {
+padding: 64px 20px;
+}
+
+  .principles-content {  
+ display: flex;
+flex-direction: column;
+align-items: flex-start;
+text-align: left;
+}
+
+  .principles-title {  
+margin-top: 40px;
+margin-bottom: 24px;
+font-weight: 700;
+font-size: 36px;
+line-height: 1.2;
+color: #000;
+}
+
+  .principles-description{
+color: #000;
+}
+
+  .principles-list{
+margin-top: 32px;
+margin-bottom: 40px;
+padding-top: 8px;
+padding-bottom: 8px;
+}
+
+  .principle-content__title{
+padding-top: 8px;
+padding-bottom: 16px;
+font-weight: 700;
+font-size: 18px;
+line-height: 1.4;
+color: #000;
+}
+
+  .principle-item:not(:last-child){
+margin-bottom: 32px;
+}
+
+  .principles-content__description{
+color: #000;
+}
+
+  .principles-image__img{
+width:335px;
+/* height:357px; */
+}
+                      @media (min-width: 768px) {
+  .our-principles {
+padding:0px;
+}
+
+  .about-container{
+padding: 64px 32px;
+width: 100%;
+max-width: 768px;
+margin: 0 auto;
+}
+
+  .principles-title { 
+font-weight: 700;
+font-size: 36px;
+line-height: 1.2;
+color: #000;
+/* white-space: nowrap; */
+}
+
+  .principles-content {  
+flex-direction: column;
+align-items: flex-start;
+text-align: left;
+}
+
+  .principles-list{
+display: flex;
+flex-direction: row;
+gap: 24px;
+}
+
+  .principles-image__img{
+width: 100%;
+height: auto;
+/* height: 704px; */
+}
+}
+                      @media (min-width: 1440px) {
+  .about-container {
+display: flex;
+gap: 80px;
+padding: 112px 64px;
+max-width: 1440px;
+width: 100%;
+margin: 0 auto;
+}
+
+  .principles-content {
+/* width: calc((100% - 80px) / 2); */
+flex: 1;  
+padding-top: 54.53px;
+padding-bottom: 54.53px;
+}
+  
+  .principles-image {
+/* width: calc((100% - 24px) / 2); */
+flex: 1;
+}
+
+  .principles-title {
+margin-top: 40px;
+margin-bottom: 24px;
+white-space: wrap;
+font-weight: 700;
+font-size: 48px;
+line-height: 1.2;
+color: #000;
+}
+   
+  .principles-description {
+margin-bottom: 32px;
+width: 100%;
+font-size: 18px;
+color: #000;
+}
+
+  .principles-list {
+display: flex;
+gap: 24px;
+margin-top: 8px;
+margin-bottom: 0px;
+padding: 0;
+}
+
+  .principle-item {
+width: calc((100% - 24px) / 2);
+margin-bottom: 0px;
+}
+
+  .principle-content__title {
+padding-top: 0px;
+font-weight: 700;
+font-size: 20px;
+line-height: 1.4;
+color: #000;
+}
+
+  .principles-content__description {
+color: #000;
+}
+
+  .principles-image__img {
+display: block;
+width: 100%;
+height: auto;
+object-fit: cover;
+}
+
+  .principle-item:not(:last-child){
+margin-bottom: 0px;
+}
+
+}

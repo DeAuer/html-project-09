@@ -1,17 +1,34 @@
 <header class="header">
-  <div class="container">
-    <nav class="nav">
-      <!-- <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="{=$icon-path}"></use>
-        </svg>
-      </a> -->
-      <ul class="nav-list"></ul>
+  <div class="container header-container">
+    <a class="logo header-logo" href="./index.html">
+      <svg class="logo-icon" width="42" height="42" aria-hidden="true">
+        <use href="./img/icons.svg#stitch"></use>
+      </svg>
+      <span class="logo-text">Stitch</span>
+    </a>
+    <nav class="header-nav">
+      <ul class="header-nav-list">
+        <li><a class="nav-link" href="#manifesto">Manifesto</a></li>
+        <li><a class="nav-link" href="#process">The Process</a></li>
+        <li><a class="nav-link" href="#works">Our Works</a></li>
+        <li><a class="nav-link" href="#principles">Our Principles</a></li>
+        <li><a class="nav-link" href="#materials">Materials</a></li>
+        <li><a class="nav-link" href="#testimonials">Testimonials</a></li>
+      </ul>
     </nav>
+    <a class="button button-primary header-cta" href="#contacts">
+      Start Your Creation
+    </a>
+    <button
+      class="button button-secondary button-menu"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      <svg class="button-menu-icon" width="24" height="24" aria-hidden="true">
+        <use href="./img/icons.svg#menu"></use>
+      </svg>
+    </button>
   </div>
 </header>
-
-<!-- щоб працювала логіка js burger повинен мати 
- aria-expanded="false"
-aria-controls="mobile-menu" 
-та class='.button-menu'-->

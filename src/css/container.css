@@ -5,6 +5,7 @@
   margin: 0 auto;
   padding: 64px 20px;
 }
+
 /* Styles for Tablet devices */
 @media only screen and (min-width: 768px) {
   .container {
@@ -12,6 +13,7 @@
     padding: 64px 32px;
   }
 }
+
 /* Styles for Desktop devices */
 @media only screen and (min-width: 1440px) {
   .container {
