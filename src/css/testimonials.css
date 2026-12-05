@@ -1,7 +1,6 @@
 .testimonials-container {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
   flex-direction: column;
   gap: 40px;
 }
@@ -14,52 +13,19 @@
   color: #000;
 }
 
-@media only screen and (min-width: 1440px) {
-  .testimonials-title {
-    font-size: 48px;
-  }
-}
-
 .testimonials-list {
   display: flex;
-  align-items: stretch;
-  justify-content: flex-start;
   flex-direction: column;
-  flex-wrap: wrap;
   gap: 16px;
   width: 100%;
 }
 
-@media only screen and (min-width: 768px) {
-  .testimonials-list {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    gap: 32px;
-  }
-}
-
-.testimonials-list-left {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-@media only screen and (min-width: 768px) {
-  .testimonials-list-left {
-    gap: 32px;
-  }
-}
-
+.testimonials-list-left,
 .testimonials-list-right {
   display: flex;
   flex-direction: column;
   gap: 16px;
-}
-
-@media only screen and (min-width: 768px) {
-  .testimonials-list-right {
-    gap: 32px;
-  }
+  min-width: 0;
 }
 
 .testimonials-item {
@@ -68,33 +34,52 @@
   justify-content: space-between;
   border: 1px solid #000;
   padding: 32px;
-  width: 335px;
+  width: 100%;
   min-height: 280px;
   gap: 24px;
 }
 
-@media only screen and (min-width: 1440px) {
-  .testimonials-item {
-    width: 640px;
-    min-height: 220px;
-  }
-}
-
-.testimonials-rewiev {
-  width: 100%;
-  max-width: none;
+.testimonials-review {
   margin: 0;
   color: #000;
 }
 
-@media only screen and (min-width: 1440px) {
-  .testimonials-rewiev {
-    font-size: 18px;
-    max-width: 576px;
+.name-author {
+  font-weight: 600;
+  color: #000;
+}
+
+/* Tablet */
+
+@media only screen and (min-width: 768px) {
+  .testimonials-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto);
+    gap: 32px;
+  }
+
+  .testimonials-list-left,
+  .testimonials-list-right {
+    display: grid;
+    grid-row: 1 / -1;
+    grid-template-rows: subgrid;
+    gap: 32px;
   }
 }
 
-.name-avtor {
-  font-weight: 600;
-  color: #000;
+/* Desktop */
+
+@media only screen and (min-width: 1440px) {
+  .testimonials-title {
+    font-size: 48px;
+  }
+
+  .testimonials-item {
+    min-height: 220px;
+  }
+
+  .testimonials-review {
+    font-size: 18px;
+  }
 }
