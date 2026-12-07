@@ -1,92 +1,118 @@
-# Web Team Project Template
+# Stitch — Custom Clothing Landing Page
 
-Цей шаблон для командних проєктів створено за допомогою Vite. Для знайомства та налаштування
-додаткових можливостей [звернись до документації](https://vitejs.dev/).
+Stitch is a responsive landing page for a custom clothing brand that creates
+unique, made-to-measure garments. The website introduces the brand, explains its
+design and production process, showcases previous creations, and provides a
+contact form for potential customers.
 
-## Створення репозиторію за шаблоном
+This project was developed as a team project during the GoIT Fullstack Developer
+course, based on a Figma design.
 
-Використовуй цей репозиторій як шаблон для створення репозиторію свого проекту.
-Для цього натисни на кнопку `«Use this template»` і обери опцію
-`«Create a new repository»`, як показано на зображенні.
+## Live Demo
 
-![Creating repo from a template step 1](./assets/template-step-1.png)
+[View the Stitch website](https://deauer.github.io/html-project-09/)
 
-На наступному етапі відкриється сторінка створення нового репозиторію. Заповни
-поле його імені, переконайся, що репозиторій публічний, після чого натисни
-кнопку `«Create repository from template»`.
+## Features
 
-![Creating repo from a template step 2](./assets/template-step-2.png)
+- Mobile-first responsive layout.
+- Desktop navigation and a full-screen menu for mobile and tablet devices.
+- Smooth scrolling to page sections.
+- Mobile menu with keyboard navigation, focus management, and Escape-key
+  support.
+- Responsive images with Retina support (`srcset`) and lazy loading for
+  below-the-fold images.
+- SVG icon sprite and reusable button and navigation styles.
+- Contact form with client-side input validation.
+- Semantic HTML and accessible interactive elements.
 
-Після того, як репозиторій буде створено, увімкни для нього GitHub Pages:
-перейди в `Settings` > `Pages` і в секції `Build and deployment` вибери `Source`
-→ `GitHub Actions`. Це єдине одноразове налаштування.
+## Page Sections
 
-![GitHub Pages: Source → GitHub Actions](./assets/repo-settings.jpg)
+- **Header** — brand logo, navigation, and call to action.
+- **Hero** — introduction to Stitch and its custom clothing service.
+- **Manifesto** — the brand's identity and philosophy.
+- **The Process** — four steps from concept to finished garment.
+- **Our Works** — a gallery of unique creations.
+- **Our Principles** — the brand's approach to quality and collaboration.
+- **Materials** — an overview of the fabrics used to create garments.
+- **Testimonials** — customer reviews.
+- **Contacts** — a form for sharing a clothing concept.
+- **Footer** — navigation, social media links, and copyright information.
 
-Тепер у тебе є особистий репозиторій проекту, зі структурою файлів та папок
-репозиторію-шаблону. Далі працюй з ним, як з будь-яким іншим особистим
-репозиторієм, клонуй його собі на комп'ютер, пиши код, роби коміти та відправляй
-їх на GitHub.
+## Technologies
 
-## Підготовка до роботи
+- HTML5 — semantic markup and reusable partials
+- CSS3 — Flexbox, Grid, media queries, and responsive styling
+- Vanilla JavaScript — mobile menu interactions
+- Vite — development server and production build
+- npm — dependency management
+- Git and GitHub — version control and team collaboration
+- GitHub Pages — deployment
+- Figma — design reference
 
-1. Переконайся, що на комп'ютері встановлено LTS-версію Node.js.
-   [Скачай та встанови](https://nodejs.org/en/) її якщо необхідно.
-2. Встанови базові залежності проекту в терміналі командою `npm install`.
-3. Запусти режим розробки, виконавши в терміналі команду `npm run dev`.
-4. Перейдіть у браузері за адресою
-   [http://localhost:5173](http://localhost:5173). Ця сторінка буде автоматично
-   перезавантажуватись після збереження змін у файли проекту.
+## Responsive Breakpoints
 
-## Файли і папки
+| Device  | Screen width |
+| ------- | ------------ |
+| Mobile  | From 375px   |
+| Tablet  | From 768px   |
+| Desktop | From 1440px  |
 
-- Свій JavaScript пиши у `src/main.js` та інших файлах, які створиш за потреби.
-- Файли розмітки компонентів сторінки повинні лежати в папці `src/partials` та
-  імпортуватись до файлу `index.html`. Наприклад, файл з розміткою хедера
-  `header.html` створюємо у папці `partials` та імпортуємо в `index.html`.
-- Файли стилів повинні лежати в папці `src/css` та підключатися до HTML-файлів
-  сторінок. Наприклад, `index.html` підключає `./css/styles.css`.
-- Зображення додавай до папки `src/img`. Збирач оптимізує їх, але тільки при
-  деплої продакшн версії проекту. Все це відбувається у хмарі, щоб не
-  навантажувати твій комп'ютер, тому що на слабких компʼютерах це може зайняти
-  багато часу.
+The layout follows the mobile-first approach. Shared styles define the
+container, typography, and UI components, while individual section styles handle
+their own layout.
 
-## Деплой
+## Getting Started
 
-Жива версія сторінки оновлюється автоматично: щоразу, коли ти змінюєш файли
-проекту й відправляєш зміни на GitHub у гілку `main` (прямим пушем або через
-прийнятий пул-реквест), проект сам перезбирається й публікується на GitHub Pages.
+### Prerequisites
 
-### Статус деплою
+- Node.js and npm
+- Git
 
-Статус деплою крайнього коміту відображається іконкою біля його ідентифікатора.
+### Installation
 
-- **Жовтий колір** - виконується збірка та деплой проекту.
-- **Зелений колір** - деплой завершився успішно.
-- **Червоний колір** - під час збірки чи деплою сталася помилка.
+Clone the repository:
 
-Більш детальну інформацію про статус можна переглянути натиснувши на іконку, і в
-вікні, що випадає, перейти за посиланням `Details`.
+```bash
+git clone https://github.com/DeAuer/html-project-09.git
+cd html-project-09
+```
 
-![Deployment status](./assets/deploy-status.png)
+Install dependencies:
 
-### Жива сторінка
+```bash
+npm install
+```
 
-Через якийсь час, зазвичай кілька хвилин, живу сторінку можна буде подивитися за
-адресою, вказаною на вкладці `Settings` > `Pages` в налаштуваннях твого
-репозиторію. Для прикладу, ось посилання на живу версію цього репозиторію-шаблону —
-у тебе буде своє:
+Start the Vite development server:
 
-[https://goitacademy.github.io/web-team-project-template/](https://goitacademy.github.io/web-team-project-template/).
+```bash
+npm run dev
+```
 
-Якщо відкриється порожня сторінка, перевір, що GitHub Pages увімкнено
-(`Settings` > `Pages`), а останній деплой у вкладці `Actions` завершився
-успішно (зелений).
+Open the local URL displayed in the terminal.
 
-## Як це працює
+### Production Build
 
-![How it works](./assets/how-it-works.png)
+```bash
+npm run build
+```
 
-Під капотом: після пуша в `main` запускається GitHub Action із
-`.github/workflows/deploy.yml`, який збирає проект і публікує його на GitHub
-Pages. Якщо щось пішло не так — деталі у вкладці `Actions`.
+To preview the production build locally, if the preview script is defined in
+`package.json`:
+
+```bash
+npm run preview
+```
+
+## Development Approach
+
+- Mobile-first layout based on the supplied Figma design.
+- Modular HTML and CSS organized by page section.
+- Shared reset and base styles for consistency across the website.
+- Feature branches, pull requests, and code review for team collaboration.
+
+## Contributors
+
+This website is a collaborative educational project. See the
+[GitHub repository](https://github.com/DeAuer/html-project-09) for the project's
+source code and contribution history.
